@@ -27,7 +27,7 @@ only where the project requires them. Every delivery hands over the source code 
 | ⚙️ **er0s** | [er0s.studiocentos.com](https://er0s.studiocentos.com) | The sovereign agent engine: deterministic kernel + 6 C-Agent roles (CEO *EROS*, CFO, CTO, COO, CBO, CLO) sharing one Brain per organization. Human approval gate, fail-closed, tenant-isolated |
 | 🏢 **StudioCentOS** | [studiocentos.com](https://studiocentos.com) | AI venture studio & bespoke software engineering — custom systems for professional studios, delivered with source code on your European server |
 | 🧬 **my0s** | [my0s.com](https://my0s.com) | Personal OS B2C: single-person CEO, brand companion, second brain — portfolio, bookings and payments in one place |
-| 🛒 **markettina** | [markettina.com](https://markettina.com) | Curated tech & desk-products store — only what passes the field use test enters the catalog |
+| 🛒 **markettina** | [markettina.com](https://markettina.com) (paused) | Curated tech & desk-products store — only what passes the field use test enters the catalog |
 | 🏙️ **salernos** | [salernos.it](https://salernos.it) | City platform for Salerno: mobility, civic passes (EUDI wallet), cultural events, transit and local services |
 | 📺 **StudioCentosTV** | [YouTube](https://youtube.com/@studiocentos) · [Kick](https://kick.com/studiocentostv) | The architecture, tested live — deep dives, benchmarks and the operational saga |
 
