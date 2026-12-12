@@ -1,60 +1,56 @@
 <div align="center">
 
 # StudioCentOS
-### Your server. Your data. Your code.
+### EROS for professional teams
 
 [![Website](https://img.shields.io/badge/studiocentos.com-0f172a?style=for-the-badge&logo=googlechrome&logoColor=38bdf8)](https://studiocentos.com)
-[![er0s](https://img.shields.io/badge/er0s-engine-0f172a?style=for-the-badge&logo=rust&logoColor=f74c00)](https://er0s.studiocentos.com)
-[![Location](https://img.shields.io/badge/Salerno_%C3%97_Barcelona-0f172a?style=for-the-badge&logo=googlemaps&logoColor=ea4335)](https://studiocentos.com)
+[![EROS](https://img.shields.io/badge/EROS-business_OS-0f172a?style=for-the-badge&logo=rust&logoColor=f74c00)](https://studiocentos.com/er0s)
 [![Contact](https://img.shields.io/badge/info%40studiocentos.com-0f172a?style=for-the-badge&logo=mail.ru&logoColor=white)](mailto:info@studiocentos.com)
 
 </div>
 
 ---
 
-StudioCentOS is the brand of Ciro Autuori, a self-employed software developer
-(autónomo) based in Barcelona. er0s, my0s, markettina and salernos are its products.
+**StudioCentOS is the commercial brand of Ciro Autuori, a self-employed software developer (autónomo) based in Spain. Its main commercial portfolio is EROS.**
 
-We build **sovereign software**: systems that run on infrastructure the client controls.
-Calculations happen in a deterministic kernel at zero token cost; AI models are connected
-only where the project requires them. Every delivery hands over the source code —
-**zero lock-in, by contract**.
+EROS is one business operating system with vertical editions for the workflows of different professional organizations. The first commercial paths are:
 
-## 🏗️ What we run today
+| EROS edition | For |
+|---|---|
+| **Financial** | Accounting and tax practices |
+| **Legal** | Law firms and legal practices |
+| **APS** | Italian third-sector and social-promotion associations |
 
-| Brand | Domain | What it is |
-|---|---|---|
-| ⚙️ **er0s** | [er0s.studiocentos.com](https://er0s.studiocentos.com) | The sovereign agent engine: deterministic kernel + 6 C-Agent roles (CEO *EROS*, CFO, CTO, COO, CBO, CLO) sharing one Brain per organization. Human approval gate, fail-closed, tenant-isolated |
-| 🏢 **StudioCentOS** | [studiocentos.com](https://studiocentos.com) | AI venture studio & bespoke software engineering — custom systems for professional studios, delivered with source code on your European server |
-| 🧬 **my0s** | [my0s.com](https://my0s.com) | Personal OS B2C: single-person CEO, brand companion, second brain — portfolio, bookings and payments in one place |
-| 🛒 **markettina** | [markettina.com](https://markettina.com) (paused) | Curated tech & desk-products store — only what passes the field use test enters the catalog |
-| 🏙️ **salernos** | [salernos.it](https://salernos.it) | City platform for Salerno: mobility, civic passes (EUDI wallet), cultural events, transit and local services |
-| 📺 **StudioCentosTV** | [YouTube](https://youtube.com/@studiocentos) · [Kick](https://kick.com/studiocentostv) | The architecture, tested live — deep dives, benchmarks and the operational saga |
+Each edition uses the same EROS core with its own sector package, console profile and workflows. Customer organizations keep their own data and access boundaries.
 
-## ✅ Live customer systems
+## EROS
 
-Not demos — these answer on their own domains, each on a dedicated node with isolated data:
+EROS combines a deterministic business kernel, a persistent organizational Brain, specialized agents and human approval controls. Financial calculations and policy checks run deterministically where possible. AI is used for work that requires language, analysis or generation.
 
-- [**gaetanobaratto.it**](https://gaetanobaratto.it) — tax studio portal: appointments, deadlines, online check-up
-- [**gerardorusso.it**](https://gerardorusso.it) — law firm portal: case intake, specializations, reviews
+- **One core, vertical packages**: Financial, Legal and APS are editions of EROS, not separate products or codebases.
+- **Organization isolation**: each customer workspace has its own data, memory, credentials and permissions.
+- **Human approval**: money, legal commitments, publishing and sensitive customer actions remain behind explicit approval controls.
+- **Operational evidence**: releases and customer-facing claims must be supported by tests and observed results.
 
-## ⚖️ How we work
+## Live customer systems
 
-- **Deterministic first** — the kernel computes without model calls; tokens are spent only where they earn it
-- **Human approval gate** — actions that need confirmation present a proposal and wait; the system never acts past its authority
-- **Isolation per organization** — one company's data, memory and budget never cross into another's
-- **Fail-closed** — unreadable config means empty config and a log line, never a panic or a fallback
-- **Source code delivered** — keys, repo, documentation: the client leaves owning everything
+- [**gaetanobaratto.it**](https://gaetanobaratto.it) — accounting and tax practice portal.
+- [**gerardorusso.it**](https://gerardorusso.it) — law firm portal.
 
-## 🔒 About this organization
+## Independent projects
 
-Our core platform **er0s** is a closed commercial product and its repositories are
-**private by design** — no public code, no public history, no customer data. The
-organizations of [@autcir](https://github.com/autcir) and
-[@StudioCentOS](https://github.com/studiocentos) hold our open and companion work.
+Other applications such as [SalernOS](https://salernos.it), [MY0S](https://my0s.com) and [MarketTina](https://markettina.com) remain separate projects with their own code, data and release cycles. They are not EROS vertical editions.
+
+## How we work
+
+StudioCentOS designs, builds and supports EROS. The owner operates as an autónomo in Spain. Customer workspaces remain isolated, and each delivery is evaluated against its actual release and operational evidence.
+
+## About this organization
+
+This organization holds the commercial EROS code and StudioCentOS product work. EROS repositories are private by design. Personal technology projects and open-source tools are maintained under [@autcir](https://github.com/autcir).
 
 ---
 
 <div align="center">
-  <sub>StudioCentOS · Ciro Autuori, autónomo · Salerno × Barcelona · © 2026</sub>
+  <sub>StudioCentOS · Ciro Autuori · Spain · © 2026</sub>
 </div>
