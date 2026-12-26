@@ -36,7 +36,7 @@ See it at work in [an accounting practice](https://studiocentos.com/en/casi/stud
 
 <img src="./activity.svg" width="100%" alt="Daily commits on the StudioCentOS products over the last 30 days">
 
-10,925 commits from 26 Nov to 25 Dec. The commits include those of the AI agents and the automatic ones. The code of these products is private.
+11,899 commits from 26 Nov to 25 Dec. The commits include those of the AI agents and the automatic ones. The code of these products is private.
 
 ## Open source and research
 
