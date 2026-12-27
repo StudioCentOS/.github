@@ -24,6 +24,7 @@ See it at work in [an accounting practice](https://studiocentos.com/en/casi/stud
 | Product | What it does | This morning |
 |---|---|---|
 | [er0s](https://studiocentos.com/en/er0s) | Customers, documents, mail and deadlines in one place, on your server | Online |
+| [Kepler](https://kepler.studiocentos.com) | Give each coding agent its own copy of the project; a second model reviews before you do | Online |
 | [SalernOS](https://salernos.it/?lang=en) | The guide to Salerno: events, places, parking and Luci d'Artista | Online |
 | [StudioCentOS News](https://news.studiocentos.com/en) | News on artificial intelligence, with the source on every article | Online |
 | [Markettina](https://markettina.studiocentos.com/it) | Offers from partner shops, with price and seller in plain sight | Online |
@@ -36,12 +37,12 @@ See it at work in [an accounting practice](https://studiocentos.com/en/casi/stud
 
 <img src="./activity.svg" width="100%" alt="Daily commits on the StudioCentOS products over the last 30 days">
 
-11,899 commits from 26 Nov to 25 Dec. The commits include those of the AI agents and the automatic ones. The code of these products is private.
+13,420 commits from 27 Nov to 26 Dec. The commits include those of the AI agents and the automatic ones. The code of these products is private.
 
 ## Open source and research
 
-The tools we publish live under [@autcir](https://github.com/autcir): [Kepler](https://github.com/autcir/kepler) for working with coding agents and [OpenVidia](https://github.com/autcir/openvidia) for your model keys. The parts that make er0s are built in [er0slab](https://github.com/er0slab).
+The tool we publish is [OpenVidia](https://github.com/er0slab/openvidia), for your model keys. It lives in [er0slab](https://github.com/er0slab), next to the parts that make er0s.
 
 Found a security problem? Write to [info@studiocentos.com](mailto:info@studiocentos.com) before making it public.
 
-<sub>This page rebuilds itself every morning from GitHub and the live sites. Last time: 26 December 2026. © 2026 StudioCentOS by Ciro Autuori · [Legal notice](https://studiocentos.com/en/legal/note-legali)</sub>
+<sub>This page rebuilds itself every morning from GitHub and the live sites. Last time: 27 December 2026. © 2026 StudioCentOS by Ciro Autuori · [Legal notice](https://studiocentos.com/en/legal/note-legali)</sub>
