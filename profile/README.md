@@ -41,7 +41,7 @@ See it at work in [an accounting practice](https://studiocentos.com/en/casi/stud
 
 ## Open source and research
 
-The tool we publish is [OpenVidia](https://github.com/er0slab/openvidia), for your model keys. It lives in [er0slab](https://github.com/er0slab), next to the parts that make er0s.
+The tool we publish lives under [@autcir](https://github.com/autcir): [OpenVidia](https://github.com/autcir/openvidia-rs) for your model keys. The parts that make er0s are built in [er0slab](https://github.com/er0slab).
 
 Found a security problem? Write to [info@studiocentos.com](mailto:info@studiocentos.com) before making it public.
 
