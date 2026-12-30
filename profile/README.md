@@ -37,7 +37,7 @@ See it at work in [an accounting practice](https://studiocentos.com/en/casi/stud
 
 <img src="./activity.svg" width="100%" alt="Daily commits on the StudioCentOS products over the last 30 days">
 
-14,000 commits from 29 Nov to 28 Dec. The commits include those of the AI agents and the automatic ones. The code of these products is private.
+13,983 commits from 30 Nov to 29 Dec. The commits include those of the AI agents and the automatic ones. The code of these products is private.
 
 ## Open source and research
 
@@ -45,4 +45,4 @@ The tool we publish lives under [@autcir](https://github.com/autcir): [OpenVidia
 
 Found a security problem? Write to [info@studiocentos.com](mailto:info@studiocentos.com) before making it public.
 
-<sub>This page rebuilds itself every morning from GitHub and the live sites. Last time: 29 December 2026. © 2026 StudioCentOS by Ciro Autuori · [Legal notice](https://studiocentos.com/en/legal/note-legali)</sub>
+<sub>This page rebuilds itself every morning from GitHub and the live sites. Last time: 30 December 2026. © 2026 StudioCentOS by Ciro Autuori · [Legal notice](https://studiocentos.com/en/legal/note-legali)</sub>
