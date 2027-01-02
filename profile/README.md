@@ -37,12 +37,12 @@ See it at work in [an accounting practice](https://studiocentos.com/en/casi/stud
 
 <img src="./activity.svg" width="100%" alt="Daily commits on the StudioCentOS products over the last 30 days">
 
-14,249 commits from 2 Dec to 31 Dec. The commits include those of the AI agents and the automatic ones. The code of these products is private.
+14,127 commits from 3 Dec to 1 Jan. The commits include those of the AI agents and the automatic ones. The code of these products is private.
 
 ## Open source and research
 
-The tool we publish lives under [@autcir](https://github.com/autcir): [OpenVidia](https://github.com/autcir/openvidia-rs) for your model keys. The parts that make er0s are built in [er0slab](https://github.com/er0slab), our own products in [StudioCentOS Lab](https://github.com/studiocentoslab).
+The tool we publish lives under [@autcir](https://github.com/autcir): [OpenVidia](https://github.com/autcir/openvidia-harness) for your model keys. The parts that make er0s are built in [er0slab](https://github.com/er0slab), our own products in [StudioCentOS Lab](https://github.com/studiocentoslab).
 
 Found a security problem? Write to [info@studiocentos.com](mailto:info@studiocentos.com) before making it public.
 
-<sub>This page rebuilds itself every morning from GitHub and the live sites. Last time: 1 January 2027. © 2026 StudioCentOS by Ciro Autuori · [Legal notice](https://studiocentos.com/en/legal/note-legali)</sub>
+<sub>This page rebuilds itself every morning from GitHub and the live sites. Last time: 2 January 2027. © 2026 StudioCentOS by Ciro Autuori · [Legal notice](https://studiocentos.com/en/legal/note-legali)</sub>
